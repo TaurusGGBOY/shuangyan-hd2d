@@ -1,0 +1,106 @@
+# Required relative paths in the local game directory
+assets/hd2d/anim/manifest.json
+assets/hd2d/terrain/manifest.json
+data/char_shards/a1_heroes.json
+data/char_shards/a2_bosses_scouts.json
+data/char_shards/a3_enemies_npcs.json
+data/decor.json
+data/environment.json
+data/hd2d_audio_map.json
+data/hd2d_cutscene_speakers.json
+data/hd2d_cutscenes.json
+data/hd2d_portraits.json
+data/hd2d_speakers.json
+data/hd2d_sprites.json
+data/hd2d_vfx.json
+data/hd2d_voice_manifest.json
+data/hd2d_weapons.json
+data/part1/actions.json
+data/part1/audio.json
+data/part1/buttons.json
+data/part1/collision.json
+data/part1/combat.json
+data/part1/dialogue.json
+data/part1/encounters.json
+data/part1/enemies.json
+data/part1/equipment.json
+data/part1/fields.json
+data/part1/figures.bin
+data/part1/figures.json
+data/part1/items.json
+data/part1/library.json
+data/part1/maps.json
+data/part1/mask_layers.json
+data/part1/mix.json
+data/part1/portals.json
+data/part1/portrait_art.json
+data/part1/portrait_layers.json
+data/part1/portraits.json
+data/part1/programs.json
+data/part1/save_fields.json
+data/part1/shapes.bin
+data/part1/shops.json
+data/part1/skills.json
+data/part1/story.json
+data/part1/texts.json
+data/part1/timelines.json
+data/part2/actions.json
+data/part2/audio.json
+data/part2/buttons.json
+data/part2/collision.json
+data/part2/combat.json
+data/part2/dialogue.json
+data/part2/encounters.json
+data/part2/enemies.json
+data/part2/equipment.json
+data/part2/fields.json
+data/part2/figures.bin
+data/part2/figures.json
+data/part2/items.json
+data/part2/library.json
+data/part2/maps.json
+data/part2/mask_layers.json
+data/part2/mix.json
+data/part2/portals.json
+data/part2/portrait_art.json
+data/part2/portrait_layers.json
+data/part2/portraits.json
+data/part2/programs.json
+data/part2/save_fields.json
+data/part2/shapes.bin
+data/part2/shops.json
+data/part2/skills.json
+data/part2/story.json
+data/part2/texts.json
+data/part2/timelines.json
+data/weapon_hand_overrides.json
+data/weapon_track.json
+data/world3d_layouts.json
+models/sy_cast_relief.glb
+view/sy_cutscene_cues.gd
+# Directory, suffix, minimum number of non-empty files (tab separated)
+assets/hd2d/anim	.png	87
+assets/hd2d/audio/bgm	.ogg	15
+assets/hd2d/audio/sfx	.ogg	78
+assets/hd2d/cutins	.png	4
+assets/hd2d/cutscenes	.png	8
+assets/hd2d/foliage	.png	6
+assets/hd2d/portraits	.png	52
+assets/hd2d/relief/anim	.png	87
+assets/hd2d/relief/sprites	.png	69
+assets/hd2d/sprites	.png	69
+assets/hd2d/terrain	.png	27
+assets/hd2d/ui	.png	2
+assets/hd2d/vfx	.png	14
+assets/hd2d/voice/barks	.ogg	54
+assets/hd2d/voice/core_p1	.ogg	26
+assets/hd2d/voice/core_p2	.ogg	17
+assets/hd2d/voice/movie_p1	.ogg	141
+assets/hd2d/voice/movie_p2	.ogg	447
+assets/hd2d/voice/part1	.ogg	120
+assets/hd2d/voice/part2	.ogg	304
+assets/hd2d/voice/static_p1	.ogg	16
+assets/hd2d/voice/static_p2	.ogg	38
+assets/hd2d/weapons	.png	13
+data/part1/audio48	.bin	44
+data/part2/audio48	.bin	67
